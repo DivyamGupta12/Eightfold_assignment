@@ -1,0 +1,6 @@
+candidate_id: C001
+
+Spoke with Ada Lovelace this morning about the platform role. She is sharp.
+Reachable at ada@analytical.io or +1 415 626 0132. She mentioned roughly 12 years
+of experience and is currently at Difference Engines. Strong in Python and
+Kubernetes; has also touched React on the frontend.

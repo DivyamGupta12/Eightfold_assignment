@@ -1,0 +1,20 @@
+{
+  "fullName": "Grace Hopper",
+  "headline": "Compiler Pioneer",
+  "location": "Arlington, Virginia, USA",
+  "emailAddress": "grace@navy.mil",
+  "skills": ["COBOL", "Compilers", "C"],
+  "positions": [
+    {
+      "companyName": "US Navy",
+      "title": "Rear Admiral",
+      "startDate": "sometime 2019",
+      "endDate": "Present",
+      "description": "Pioneered machine-independent programming languages."
+    }
+  ],
+  "educations": [
+    {"schoolName": "Yale University", "degreeName": "PhD", "fieldOfStudy": "Mathematics", "endYear": "1934"}
+  ],
+  "ingested_at": "2026-03-05"
+}

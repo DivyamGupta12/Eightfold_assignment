@@ -1,0 +1,30 @@
+{
+  "candidate_id": "C001",
+  "fullName": "Ada Lovelace",
+  "headline": "Staff Engineer | Distributed Systems",
+  "location": "San Francisco, California, United States",
+  "emailAddress": "ada@analytical.io",
+  "phoneNumber": "+1 415 626 0132",
+  "profileUrl": "https://linkedin.com/in/adalovelace",
+  "websites": ["https://ada.dev"],
+  "skills": ["Python", "Node.js", "Kubernetes", "React", "reactjs"],
+  "positions": [
+    {
+      "companyName": "Difference Engines",
+      "title": "Principal Engineer",
+      "startDate": "2021-03",
+      "endDate": "Present",
+      "description": "Leads the distributed systems group building fault-tolerant compute."
+    },
+    {
+      "companyName": "Analytical Engines",
+      "title": "Senior Engineer",
+      "startDate": "2016-06",
+      "endDate": "2021-02"
+    }
+  ],
+  "educations": [
+    {"schoolName": "University of London", "degreeName": "BSc", "fieldOfStudy": "Mathematics", "endYear": "2009"}
+  ],
+  "ingested_at": "2026-03-01"
+}

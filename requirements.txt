@@ -1,0 +1,5 @@
+phonenumbers>=8.13.0
+pycountry>=24.0.0
+jsonschema>=4.20.0
+streamlit>=1.30.0
+pytest>=8.0.0

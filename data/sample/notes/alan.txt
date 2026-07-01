@@ -1,0 +1,5 @@
+candidate_id: C002
+
+Met Alan Turing for the research scientist screen. Reachable at +44 20 7183 8750.
+Works as a Cryptanalyst at Bletchley Park. Very strong in Go, C++ and machine
+learning. About 15 years of experience. Email alan.turing@bletchley.uk.

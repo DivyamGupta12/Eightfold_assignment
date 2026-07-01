@@ -1,0 +1,4 @@
+candidate_id,name,email,phone,country,city,region,headline,current_company,title,start,skills,years_experience,linkedin,github,ingested_at
+C001,Ada Lovelace,ada@analytical.io,(415) 626 0132,US,San Francisco,CA,"Principal Engineer, Distributed Systems",Analytical Engines,Senior Engineer,2016-06,Python; JS; React,12,https://linkedin.com/in/adalovelace,https://github.com/ada,2026-01-15
+C002,Alan Turing,alan.turing@bletchley.uk; not-an-email,N/A,GB,London,,Cryptanalyst & Mathematician,Bletchley Park,Cryptanalyst,1939-09,"Go, C++, Machine Learning, ml",15,,,2026-02-01
+C777,,,bad,,,,,,,,,,,

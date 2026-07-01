@@ -1,0 +1,40 @@
+[
+  {
+    "full_name": "Ada Lovelace",
+    "primary_email": "ada@analytical.io",
+    "phone": "+14156260132",
+    "country": "US",
+    "skills": [
+      "JavaScript",
+      "Kubernetes",
+      "Node.js",
+      "Python",
+      "React"
+    ],
+    "overall_confidence": 0.8018
+  },
+  {
+    "full_name": "Alan Turing",
+    "primary_email": "alan.turing@bletchley.uk",
+    "phone": "+442071838750",
+    "country": "GB",
+    "skills": [
+      "C++",
+      "Go",
+      "Machine Learning"
+    ],
+    "overall_confidence": 0.6722
+  },
+  {
+    "full_name": "Grace Hopper",
+    "primary_email": "grace@navy.mil",
+    "phone": "+12022243121",
+    "country": "US",
+    "skills": [
+      "C",
+      "Cobol",
+      "Compilers"
+    ],
+    "overall_confidence": 0.4735
+  }
+]

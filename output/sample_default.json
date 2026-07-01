@@ -1,0 +1,627 @@
+[
+  {
+    "candidate_id": "C001",
+    "full_name": "Ada Lovelace",
+    "emails": [
+      "ada@analytical.io"
+    ],
+    "phones": [
+      "+14156260132"
+    ],
+    "location": {
+      "city": "San Francisco",
+      "region": "CA",
+      "country": "US"
+    },
+    "links": {
+      "linkedin": "https://linkedin.com/in/adalovelace",
+      "github": "https://github.com/ada",
+      "portfolio": "https://ada.dev",
+      "other": []
+    },
+    "headline": "Principal Engineer, Distributed Systems",
+    "years_experience": 12,
+    "skills": [
+      {
+        "name": "JavaScript",
+        "confidence": 0.81,
+        "sources": [
+          "recruiter_csv:recruiter.csv#C001"
+        ]
+      },
+      {
+        "name": "Kubernetes",
+        "confidence": 0.6238,
+        "sources": [
+          "linkedin:ada.json#C001",
+          "recruiter_notes:ada.txt"
+        ]
+      },
+      {
+        "name": "Node.js",
+        "confidence": 0.5737,
+        "sources": [
+          "linkedin:ada.json#C001"
+        ]
+      },
+      {
+        "name": "Python",
+        "confidence": 0.91,
+        "sources": [
+          "linkedin:ada.json#C001",
+          "recruiter_csv:recruiter.csv#C001",
+          "recruiter_notes:ada.txt"
+        ]
+      },
+      {
+        "name": "React",
+        "confidence": 0.91,
+        "sources": [
+          "linkedin:ada.json#C001",
+          "recruiter_csv:recruiter.csv#C001",
+          "recruiter_notes:ada.txt"
+        ]
+      }
+    ],
+    "experience": [
+      {
+        "company": "Analytical Engines",
+        "title": "Senior Engineer",
+        "start": "2016-06",
+        "end": "2021-02",
+        "summary": null
+      },
+      {
+        "company": "Difference Engines",
+        "title": "Principal Engineer",
+        "start": "2021-03",
+        "end": null,
+        "summary": "Leads the distributed systems group building fault-tolerant compute."
+      }
+    ],
+    "education": [
+      {
+        "institution": "University of London",
+        "degree": "BSc",
+        "field": "Mathematics",
+        "end_year": 2009
+      }
+    ],
+    "provenance": [
+      {
+        "field": "candidate_id",
+        "source": "recruiter_csv:recruiter.csv#C001",
+        "method": "structured_field",
+        "value": "C001",
+        "won": true
+      },
+      {
+        "field": "full_name",
+        "source": "recruiter_csv:recruiter.csv#C001",
+        "method": "structured_field",
+        "value": "Ada Lovelace",
+        "won": true
+      },
+      {
+        "field": "headline",
+        "source": "recruiter_csv:recruiter.csv#C001",
+        "method": "structured_field",
+        "value": "Principal Engineer, Distributed Systems",
+        "won": true
+      },
+      {
+        "field": "headline",
+        "source": "linkedin:ada.json#C001",
+        "method": "api",
+        "value": "Staff Engineer | Distributed Systems",
+        "won": false
+      },
+      {
+        "field": "headline",
+        "source": "recruiter_notes:ada.txt",
+        "method": "heuristic_span",
+        "value": "at Difference Engines",
+        "won": false
+      },
+      {
+        "field": "years_experience",
+        "source": "recruiter_csv:recruiter.csv#C001",
+        "method": "structured_field",
+        "value": 12,
+        "won": true
+      },
+      {
+        "field": "location.city",
+        "source": "recruiter_csv:recruiter.csv#C001",
+        "method": "structured_field",
+        "value": "San Francisco",
+        "won": true
+      },
+      {
+        "field": "location.region",
+        "source": "recruiter_csv:recruiter.csv#C001",
+        "method": "structured_field",
+        "value": "CA",
+        "won": true
+      },
+      {
+        "field": "location.region",
+        "source": "linkedin:ada.json#C001",
+        "method": "api",
+        "value": "California",
+        "won": false
+      },
+      {
+        "field": "location.country",
+        "source": "recruiter_csv:recruiter.csv#C001",
+        "method": "structured_field",
+        "value": "US",
+        "won": true
+      },
+      {
+        "field": "links.linkedin",
+        "source": "recruiter_csv:recruiter.csv#C001",
+        "method": "structured_field",
+        "value": "https://linkedin.com/in/adalovelace",
+        "won": true
+      },
+      {
+        "field": "links.github",
+        "source": "recruiter_csv:recruiter.csv#C001",
+        "method": "structured_field",
+        "value": "https://github.com/ada",
+        "won": true
+      },
+      {
+        "field": "links.portfolio",
+        "source": "linkedin:ada.json#C001",
+        "method": "api",
+        "value": "https://ada.dev",
+        "won": true
+      },
+      {
+        "field": "emails",
+        "source": "recruiter_csv:recruiter.csv#C001",
+        "method": "structured_field",
+        "value": "ada@analytical.io",
+        "won": true
+      },
+      {
+        "field": "phones",
+        "source": "recruiter_csv:recruiter.csv#C001",
+        "method": "structured_field",
+        "value": "+14156260132",
+        "won": true
+      },
+      {
+        "field": "skills",
+        "source": "recruiter_csv:recruiter.csv#C001",
+        "method": "structured_field",
+        "value": "JavaScript",
+        "won": true
+      },
+      {
+        "field": "skills",
+        "source": "linkedin:ada.json#C001",
+        "method": "api",
+        "value": "Kubernetes",
+        "won": true
+      },
+      {
+        "field": "skills",
+        "source": "recruiter_notes:ada.txt",
+        "method": "heuristic_span",
+        "value": "Kubernetes",
+        "won": true
+      },
+      {
+        "field": "skills",
+        "source": "linkedin:ada.json#C001",
+        "method": "api",
+        "value": "Node.js",
+        "won": true
+      },
+      {
+        "field": "skills",
+        "source": "recruiter_csv:recruiter.csv#C001",
+        "method": "structured_field",
+        "value": "Python",
+        "won": true
+      },
+      {
+        "field": "skills",
+        "source": "linkedin:ada.json#C001",
+        "method": "api",
+        "value": "Python",
+        "won": true
+      },
+      {
+        "field": "skills",
+        "source": "recruiter_notes:ada.txt",
+        "method": "heuristic_span",
+        "value": "Python",
+        "won": true
+      },
+      {
+        "field": "skills",
+        "source": "recruiter_csv:recruiter.csv#C001",
+        "method": "structured_field",
+        "value": "React",
+        "won": true
+      },
+      {
+        "field": "skills",
+        "source": "linkedin:ada.json#C001",
+        "method": "api",
+        "value": "React",
+        "won": true
+      },
+      {
+        "field": "skills",
+        "source": "linkedin:ada.json#C001",
+        "method": "api",
+        "value": "React",
+        "won": true
+      },
+      {
+        "field": "skills",
+        "source": "recruiter_notes:ada.txt",
+        "method": "heuristic_span",
+        "value": "React",
+        "won": true
+      },
+      {
+        "field": "experience",
+        "source": "recruiter_csv:recruiter.csv#C001",
+        "method": "structured_field",
+        "value": "Analytical Engines",
+        "won": true
+      },
+      {
+        "field": "experience",
+        "source": "linkedin:ada.json#C001",
+        "method": "api",
+        "value": "Difference Engines",
+        "won": true
+      },
+      {
+        "field": "education",
+        "source": "linkedin:ada.json#C001",
+        "method": "api",
+        "value": "University of London",
+        "won": true
+      }
+    ],
+    "overall_confidence": 0.8018
+  },
+  {
+    "candidate_id": "C002",
+    "full_name": "Alan Turing",
+    "emails": [
+      "alan.turing@bletchley.uk"
+    ],
+    "phones": [
+      "+442071838750"
+    ],
+    "location": {
+      "city": "London",
+      "region": null,
+      "country": "GB"
+    },
+    "links": {
+      "linkedin": null,
+      "github": null,
+      "portfolio": null,
+      "other": []
+    },
+    "headline": "Cryptanalyst & Mathematician",
+    "years_experience": 15,
+    "skills": [
+      {
+        "name": "C++",
+        "confidence": 0.86,
+        "sources": [
+          "recruiter_csv:recruiter.csv#C002",
+          "recruiter_notes:alan.txt"
+        ]
+      },
+      {
+        "name": "Go",
+        "confidence": 0.86,
+        "sources": [
+          "recruiter_csv:recruiter.csv#C002",
+          "recruiter_notes:alan.txt"
+        ]
+      },
+      {
+        "name": "Machine Learning",
+        "confidence": 0.81,
+        "sources": [
+          "recruiter_csv:recruiter.csv#C002"
+        ]
+      }
+    ],
+    "experience": [
+      {
+        "company": "Bletchley Park",
+        "title": "Cryptanalyst",
+        "start": "1939-09",
+        "end": null,
+        "summary": null
+      }
+    ],
+    "education": [],
+    "provenance": [
+      {
+        "field": "candidate_id",
+        "source": "recruiter_csv:recruiter.csv#C002",
+        "method": "structured_field",
+        "value": "C002",
+        "won": true
+      },
+      {
+        "field": "full_name",
+        "source": "recruiter_csv:recruiter.csv#C002",
+        "method": "structured_field",
+        "value": "Alan Turing",
+        "won": true
+      },
+      {
+        "field": "headline",
+        "source": "recruiter_csv:recruiter.csv#C002",
+        "method": "structured_field",
+        "value": "Cryptanalyst & Mathematician",
+        "won": true
+      },
+      {
+        "field": "headline",
+        "source": "recruiter_notes:alan.txt",
+        "method": "heuristic_span",
+        "value": "Cryptanalyst",
+        "won": false
+      },
+      {
+        "field": "years_experience",
+        "source": "recruiter_csv:recruiter.csv#C002",
+        "method": "structured_field",
+        "value": 15,
+        "won": true
+      },
+      {
+        "field": "location.city",
+        "source": "recruiter_csv:recruiter.csv#C002",
+        "method": "structured_field",
+        "value": "London",
+        "won": true
+      },
+      {
+        "field": "location.country",
+        "source": "recruiter_csv:recruiter.csv#C002",
+        "method": "structured_field",
+        "value": "GB",
+        "won": true
+      },
+      {
+        "field": "emails",
+        "source": "recruiter_csv:recruiter.csv#C002",
+        "method": "structured_field",
+        "value": "alan.turing@bletchley.uk",
+        "won": true
+      },
+      {
+        "field": "phones",
+        "source": "recruiter_notes:alan.txt",
+        "method": "regex",
+        "value": "+442071838750",
+        "won": true
+      },
+      {
+        "field": "skills",
+        "source": "recruiter_csv:recruiter.csv#C002",
+        "method": "structured_field",
+        "value": "C++",
+        "won": true
+      },
+      {
+        "field": "skills",
+        "source": "recruiter_notes:alan.txt",
+        "method": "heuristic_span",
+        "value": "C++",
+        "won": true
+      },
+      {
+        "field": "skills",
+        "source": "recruiter_csv:recruiter.csv#C002",
+        "method": "structured_field",
+        "value": "Go",
+        "won": true
+      },
+      {
+        "field": "skills",
+        "source": "recruiter_notes:alan.txt",
+        "method": "heuristic_span",
+        "value": "Go",
+        "won": true
+      },
+      {
+        "field": "skills",
+        "source": "recruiter_csv:recruiter.csv#C002",
+        "method": "structured_field",
+        "value": "Machine Learning",
+        "won": true
+      },
+      {
+        "field": "skills",
+        "source": "recruiter_csv:recruiter.csv#C002",
+        "method": "structured_field",
+        "value": "Machine Learning",
+        "won": true
+      },
+      {
+        "field": "experience",
+        "source": "recruiter_csv:recruiter.csv#C002",
+        "method": "structured_field",
+        "value": "Bletchley Park",
+        "won": true
+      }
+    ],
+    "overall_confidence": 0.6722
+  },
+  {
+    "candidate_id": "grace@navy.mil",
+    "full_name": "Grace Hopper",
+    "emails": [
+      "grace@navy.mil"
+    ],
+    "phones": [
+      "+12022243121"
+    ],
+    "location": {
+      "city": "Arlington",
+      "region": "Virginia",
+      "country": "US"
+    },
+    "links": {
+      "linkedin": null,
+      "github": null,
+      "portfolio": null,
+      "other": []
+    },
+    "headline": "Compiler Pioneer",
+    "years_experience": 8,
+    "skills": [
+      {
+        "name": "C",
+        "confidence": 0.5737,
+        "sources": [
+          "linkedin:grace.json#0"
+        ]
+      },
+      {
+        "name": "Cobol",
+        "confidence": 0.459,
+        "sources": [
+          "linkedin:grace.json#0"
+        ]
+      },
+      {
+        "name": "Compilers",
+        "confidence": 0.459,
+        "sources": [
+          "linkedin:grace.json#0"
+        ]
+      }
+    ],
+    "experience": [
+      {
+        "company": "US Navy",
+        "title": "Rear Admiral",
+        "start": null,
+        "end": null,
+        "summary": "Pioneered machine-independent programming languages."
+      }
+    ],
+    "education": [
+      {
+        "institution": "Yale University",
+        "degree": "PhD",
+        "field": "Mathematics",
+        "end_year": 1934
+      }
+    ],
+    "provenance": [
+      {
+        "field": "full_name",
+        "source": "linkedin:grace.json#0",
+        "method": "api",
+        "value": "Grace Hopper",
+        "won": true
+      },
+      {
+        "field": "headline",
+        "source": "linkedin:grace.json#0",
+        "method": "api",
+        "value": "Compiler Pioneer",
+        "won": true
+      },
+      {
+        "field": "years_experience",
+        "source": "recruiter_notes:grace.txt",
+        "method": "heuristic_span",
+        "value": 8,
+        "won": true
+      },
+      {
+        "field": "location.city",
+        "source": "linkedin:grace.json#0",
+        "method": "api",
+        "value": "Arlington",
+        "won": true
+      },
+      {
+        "field": "location.region",
+        "source": "linkedin:grace.json#0",
+        "method": "api",
+        "value": "Virginia",
+        "won": true
+      },
+      {
+        "field": "location.country",
+        "source": "linkedin:grace.json#0",
+        "method": "api",
+        "value": "US",
+        "won": true
+      },
+      {
+        "field": "emails",
+        "source": "linkedin:grace.json#0",
+        "method": "api",
+        "value": "grace@navy.mil",
+        "won": true
+      },
+      {
+        "field": "phones",
+        "source": "recruiter_notes:grace.txt",
+        "method": "regex",
+        "value": "+12022243121",
+        "won": true
+      },
+      {
+        "field": "skills",
+        "source": "linkedin:grace.json#0",
+        "method": "api",
+        "value": "C",
+        "won": true
+      },
+      {
+        "field": "skills",
+        "source": "linkedin:grace.json#0",
+        "method": "api",
+        "value": "Cobol",
+        "won": true
+      },
+      {
+        "field": "skills",
+        "source": "linkedin:grace.json#0",
+        "method": "api",
+        "value": "Compilers",
+        "won": true
+      },
+      {
+        "field": "experience",
+        "source": "linkedin:grace.json#0",
+        "method": "api",
+        "value": "US Navy",
+        "won": true
+      },
+      {
+        "field": "education",
+        "source": "linkedin:grace.json#0",
+        "method": "api",
+        "value": "Yale University",
+        "won": true
+      }
+    ],
+    "overall_confidence": 0.4735
+  }
+]
